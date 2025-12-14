@@ -60,6 +60,10 @@ data
 ```
 You can change running parameters in the run.sh.
 
+## Jupyter Notebook
+
+To run the full pipeline from a single notebook instead of the command line, open `notebooks/gdn_single_notebook_run.ipynb` in Jupyter and execute the cells from top to bottom. The notebook loads the demo `msl` dataset, trains the model, and reports evaluation metrics while saving artifacts under `notebooks/artifacts/`.
+
 # Others
 SWaT and WADI datasets can be requested from [iTrust](https://itrust.sutd.edu.sg/)
 
